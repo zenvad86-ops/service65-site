@@ -398,7 +398,7 @@ details p { margin: 0 0 16px; color: var(--muted); }
   .hero-grid, .doc-layout, .pay-grid, .grid-4, .contact-cards, .footer-grid {
     grid-template-columns: 1fr;
   }
-  .grid-3, .grid-5 { grid-template-columns: 1fr 1fr; }
+  .grid-3, .grid-5, #tariffs .grid-4 { grid-template-columns: 1fr 1fr; }
   .doc-toc { position: static; }
   .hero-art-wrap { order: -1; max-width: 420px; }
   .cta-band { flex-direction: column; align-items: flex-start; }
@@ -420,7 +420,7 @@ details p { margin: 0 0 16px; color: var(--muted); }
   body.nav-open { overflow: hidden; }
   .hero { padding: 36px 0 28px; }
   section { padding: 48px 0; }
-  .grid-3, .grid-5 { grid-template-columns: 1fr; }
+  .grid-3, .grid-5, #tariffs .grid-4 { grid-template-columns: 1fr; }
   .doc-body { padding: 24px 20px 32px; }
   .req { grid-template-columns: 1fr; gap: 0 0; }
   .req dt { margin-top: 8px; }
@@ -436,5 +436,5 @@ details p { margin: 0 0 16px; color: var(--muted); }
 
 /* Тарифы: подзаголовки личного и семейного */
 #tariffs h3 { font-size: 22px; margin: 8px 0 16px; }
-#tariffs .grid-5 + h3 { margin-top: 48px; }
+#tariffs .grid-4 + h3 { margin-top: 48px; }
 #tariffs h3 + .section-lead { margin-bottom: 22px; }
