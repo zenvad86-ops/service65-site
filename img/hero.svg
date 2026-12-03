@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" fill="none" role="img" aria-hidden="true">
+  <rect x="40" y="30" width="440" height="400" rx="40" fill="#fffcf6" stroke="#ddd7cb"/>
+  <rect x="86" y="70" width="200" height="320" rx="28" fill="#152033"/>
+  <rect x="98" y="92" width="176" height="276" rx="18" fill="#0d6b64"/>
+  <rect x="98" y="92" width="176" height="276" rx="18" fill="url(#g)" fill-opacity=".35"/>
+  <circle cx="186" cy="330" r="10" fill="#fffcf6" fill-opacity=".7"/>
+  <rect x="154" y="104" width="64" height="8" rx="4" fill="#fffcf6" fill-opacity=".35"/>
+  <path d="M186 170l52 40v78c0 8.8-7.2 16-16 16h-72c-8.8 0-16-7.2-16-16v-78l52-40z" fill="#fffcf6"/>
+  <circle cx="186" cy="236" r="16" fill="#0d6b64"/>
+  <rect x="310" y="120" width="150" height="86" rx="18" fill="#e5f3f1"/>
+  <text x="330" y="154" fill="#0a514c" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700">Шифрование</text>
+  <text x="330" y="176" fill="#5a6576" font-family="Manrope, Arial, sans-serif" font-size="13">трафика на устройстве</text>
+  <rect x="310" y="220" width="150" height="86" rx="18" fill="#f8edd8"/>
+  <text x="330" y="254" fill="#5c3e12" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700">Карты и СБП</text>
+  <text x="330" y="276" fill="#5a6576" font-family="Manrope, Arial, sans-serif" font-size="13">оплата через ЮKassa</text>
+  <rect x="310" y="320" width="150" height="86" rx="18" fill="#ece9e1"/>
+  <text x="330" y="354" fill="#152033" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700">Доступ сразу</text>
+  <text x="330" y="376" fill="#5a6576" font-family="Manrope, Arial, sans-serif" font-size="13">после подтверждения</text>
+  <defs>
+    <linearGradient id="g" x1="98" y1="92" x2="274" y2="368">
+      <stop stop-color="#fffcf6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a514c"/>
+    </linearGradient>
+  </defs>
+</svg>
