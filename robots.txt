@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /connect
+Disallow: /sub
+Disallow: /open
+Disallow: /pay
+Disallow: /download
+Sitemap: https://service-65.ru/sitemap.xml
